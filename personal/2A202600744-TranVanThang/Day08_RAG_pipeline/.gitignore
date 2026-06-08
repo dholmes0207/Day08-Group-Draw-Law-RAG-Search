@@ -1,0 +1,20 @@
+# API Keys and Environment Variables
+.env
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local archives
+*.zip
+*.tar.gz
+
+# OS generated files
+.DS_Store
+Thumbs.db
