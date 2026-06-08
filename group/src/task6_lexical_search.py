@@ -7,7 +7,7 @@ Weaviate BM25 built-in), hãy giải thích cơ chế trong buổi demo → +5 b
 Cài đặt:
     pip install rank-bm25
 
-BM25 hoạt động thế nào:
+BM25 hoạt động thế nào: .
     - Term Frequency (TF): từ xuất hiện nhiều trong document → điểm cao
     - Inverse Document Frequency (IDF): từ hiếm → quan trọng hơn
     - Document length normalization: document dài không bị ưu tiên quá mức
