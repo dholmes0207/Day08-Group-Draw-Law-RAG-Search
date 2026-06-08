@@ -1,5 +1,6 @@
 """
 Task 2 — Crawl bài báo về nghệ sĩ liên quan tới ma tuý.
+# Member 1 (Data Engineer) đã thu thập dữ liệu.
 
 Hướng dẫn:
     1. Crawl tối thiểu 5 bài báo từ các trang tin tức Việt Nam.

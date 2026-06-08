@@ -1,5 +1,6 @@
 """
 Task 1 — Thu thập văn bản pháp luật về ma tuý và các chất cấm.
+# Member 1 (Data Engineer) đã thực hiện task này.
 
 Hướng dẫn:
     1. Tìm tối thiểu 3 văn bản pháp luật (PDF/DOCX) từ các nguồn chính thống.
