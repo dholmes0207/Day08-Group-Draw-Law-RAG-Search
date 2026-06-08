@@ -1,5 +1,5 @@
 """
-Task 10 — Generation Có Citation.
+Task 10 — Generation Có Citation + Order
 
 Hướng dẫn:
     1. Chọn top_k, top_p phù hợp (giải thích lý do)
