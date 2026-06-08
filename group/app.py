@@ -19,7 +19,7 @@ from src.task8_pageindex_vectorless import pageindex_search
 from src.task9_retrieval_pipeline import retrieve
 from src.task10_generation import generate_with_citation, reorder_for_llm, format_context
 
-# Cấu hình giao diện Streamlit
+# Cấu hình giao diện Streamlit run app.py
 st.set_page_config(
     page_title="DrugLaw AI — Search Engine",
     page_icon="🔍",
