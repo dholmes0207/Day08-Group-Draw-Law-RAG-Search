@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Hình phạt cho tội tàng trữ trái phép chất ma tuý theo Điều 249 Bộ luật Hình sự?",
+    "expected_answer": "Phạt tù từ 1 đến 5 năm đối với trường hợp tàng trữ từ 1g đến dưới 5g heroin hoặc cocaine, hoặc chất ma tuý khác với khối lượng tương đương.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 249"
+  },
+  {
+    "question": "Luật Phòng chống ma tuý 2021 quy định những hình thức cai nghiện nào?",
+    "expected_answer": "Cai nghiện tự nguyện tại gia đình, cai nghiện tự nguyện tại cộng đồng, cai nghiện tự nguyện tại cơ sở cai nghiện, và cai nghiện bắt buộc tại cơ sở cai nghiện.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+  },
+  {
+    "question": "Danh mục các chất ma tuý thuộc nhóm I theo quy định pháp luật Việt Nam gồm những chất nào?",
+    "expected_answer": "Nhóm I gồm các chất ma tuý tuyệt đối cấm sử dụng trong y học và đời sống, bao gồm heroin, cocaine, methamphetamine, MDMA (ecstasy), cannabis (cần sa), và các chất tương tự.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP, Phụ lục I"
+  },
+  {
+    "question": "Người dưới 18 tuổi có bị đưa vào cơ sở cai nghiện bắt buộc không?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021, người từ đủ 12 tuổi đến dưới 18 tuổi bị đưa vào cơ sở cai nghiện bắt buộc khi thuộc một trong các trường hợp quy định tại Điều 33, tuy nhiên không bị coi là biện pháp xử lý vi phạm hành chính.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Điều 33"
+  },
+  {
+    "question": "Mức phạt tù tối đa cho Tội mua bán trái phép chất ma túy theo Điều 251 Bộ luật Hình sự là gì?",
+    "expected_answer": "Mức phạt tối đa cho Tội mua bán trái phép chất ma túy là 20 năm tù, tù chung thân hoặc tử hình.",
+    "expected_context": "Bộ luật Hình sự, Điều 251"
+  },
+  {
+    "question": "Nghệ sĩ hài Hiệp Gà bị bắt vào năm nào và vì tội gì?",
+    "expected_answer": "Nghệ sĩ hài Hiệp Gà bị bắt quả tang tàng trữ trái phép chất ma túy (heroin) vào năm 2007 và bị tuyên phạt 24 tháng tù giam.",
+    "expected_context": "article_04.md, article_02.md, article_05.md"
+  },
+  {
+    "question": "Diễn viên Lệ Hằng (Xin hãy tin em) bị khởi tố vì tội gì và vào năm nào?",
+    "expected_answer": "Diễn viên Lệ Hằng bị khởi tố năm 2023 vì hành vi mua bán trái phép chất ma túy.",
+    "expected_context": "article_04.md, article_02.md"
+  },
+  {
+    "question": "Ca sĩ Chu Bin bị tạm giữ vì hành vi gì?",
+    "expected_answer": "Ca sĩ Chu Bin (Chu Đăng Thanh) bị tạm giữ để điều tra về hành vi tổ chức, sử dụng trái phép chất ma túy tại quận 10, TPHCM.",
+    "expected_context": "article_02.md"
+  },
+  {
+    "question": "Ai là người bị tuyên án 13 năm tù vì sử dụng ma túy dẫn đến ảo giác và gây ra cái chết của một cô gái?",
+    "expected_answer": "Ca sĩ Châu Việt Cường bị tuyên án 13 năm tù vì sử dụng ma túy dẫn đến ảo giác và nhét tỏi vào miệng một cô gái khiến cô tử vong vào năm 2008.",
+    "expected_context": "article_02.md"
+  },
+  {
+    "question": "Người mẫu Đinh Nhi Ko Lai bị bắt vào thời gian nào?",
+    "expected_answer": "Người mẫu Đinh Nhi Ko Lai bị bắt vào ngày 25/6 vì liên quan đến chất cấm.",
+    "expected_context": "article_02.md"
+  },
+  {
+    "question": "Chỉ trong chưa đầy 1 tháng, 3 nghệ sĩ nào ở showbiz Việt bị khởi tố liên quan đến ma túy?",
+    "expected_answer": "Chỉ trong chưa đầy 1 tháng, showbiz Việt liên tiếp chấn động bởi các vụ việc nghệ sĩ bị khởi tố vì liên quan đến ma túy gồm ca sĩ Miu Lê (tại Hải Phòng), Long Nhật và Sơn Ngọc Minh (trong chuyên án ma túy quy mô lớn tại TPHCM).",
+    "expected_context": "article_05.md"
+  },
+  {
+    "question": "Mức xử phạt hành chính đối với hành vi sử dụng trái phép chất ma túy là bao nhiêu?",
+    "expected_answer": "Theo các quy định pháp luật Việt Nam hiện hành, hành vi sử dụng trái phép chất ma túy chủ yếu bị áp dụng các biện pháp giáo dục tại xã phường hoặc đưa đi cai nghiện, không còn là tội danh hình sự nhưng có chế tài xử phạt hành chính cảnh cáo hoặc phạt tiền.",
+    "expected_context": "Luật Phòng chống ma tuý 2021"
+  },
+  {
+    "question": "Quy trình xử lý nghệ sĩ vi phạm pháp luật (hạn chế phát sóng, biểu diễn) được phối hợp xây dựng bởi những bộ nào?",
+    "expected_answer": "Quy trình xử lý nghệ sĩ vi phạm được phối hợp xây dựng bởi Bộ Thông tin và Truyền thông (TT&TT) và Bộ Văn hóa, Thể thao và Du lịch (VHTTDL).",
+    "expected_context": "article_02.md"
+  },
+  {
+    "question": "PGS.TS Bùi Hoài Sơn đề xuất biện pháp gì đối với nghệ sĩ vi phạm ma túy?",
+    "expected_answer": "PGS.TS Bùi Hoài Sơn đề xuất xây dựng cơ chế nghề nghiệp rõ ràng, hạn chế sự xuất hiện của nghệ sĩ vi phạm trong các chương trình dành cho thanh thiếu niên, sự kiện cộng đồng, quảng bá và đưa điều khoản đạo đức vào hợp đồng kinh tế.",
+    "expected_context": "article_04.md"
+  },
+  {
+    "question": "Cơ quan nào lập danh sách nghệ sĩ vi phạm để chuyển cho Bộ Văn hóa, Thể thao và Du lịch kiểm soát sự hiện diện?",
+    "expected_answer": "Bộ Thông tin và Truyền thông (TT&TT) sẽ lập danh sách nghệ sĩ vi phạm để phối hợp với Bộ Văn hóa, Thể thao và Du lịch (VHTTDL) thực hiện kiểm soát và hạn chế sự hiện diện của họ.",
+    "expected_context": "article_02.md"
+  }
+]
